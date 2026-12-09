@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Topper Personalizado",
+    "description": "Topper personalizado para tortas y eventos especiales.",
+    "price": 2500,
+    "category": "toppers",
+    "image": "/assets/img/tpf2.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Almanaque Personalizado",
+    "description": "Almanaques corporativos para negocios y emprendimientos.",
+    "price": 4500,
+    "category": "almanaques",
+    "image": "/assets/img/tpf3.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Sticker Personalizado",
+    "description": "Stickers de alta calidad y troquelados para productos.",
+    "price": 3500,
+    "category": "stickers",
+    "image": "/assets/img/tpf4.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Tarjetas Personales",
+    "description": "Diseños exclusivos impresos para tu marca o negocio.",
+    "price": 4000,
+    "category": "papeleria",
+    "image": "/assets/img/tpf5.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Etiquetas Adhesivas",
+    "description": "Etiquetas personalizadas ideales para packaging.",
+    "price": 3000,
+    "category": "stickers",
+    "image": "/assets/img/tpf6.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Stickers Circulares",
+    "description": "Pack de 10 stickers circulares personalizados.",
+    "price": 3500,
+    "category": "stickers",
+    "image": "/assets/img/tpf7.jpg"
+  }
+]
